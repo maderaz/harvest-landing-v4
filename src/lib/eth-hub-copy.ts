@@ -159,7 +159,7 @@ export function stakingAnswer(c: EthCohort, s: StakingReference | null): string 
       : "";
   if (!s) {
     return (
-      `This index does not hold a current staking rate to compare against, so it cannot say. ` +
+      `Harvest's index holds no current staking rate to compare against, so it cannot say yet. ` +
       `What it measures is the lending side: as of ${c.asOf}, strategies holding at least ` +
       `${tvl(c.fundedFloor)} paid ${apyFloorLabel(c.fundedMinApy)} to ${apy(c.fundedMaxApy)}.` +
       loopNote
