@@ -1,22 +1,14 @@
 {
   "name": "Lido stETH APR",
-  "source": "Lido stETH TokenRebased events on Ethereum mainnet",
+  "source": "Lido stETH share rate and AccountingOracle reference slot, read from Ethereum mainnet state",
   "contract": "0xae7ab96520DE3A18E5e111B5EaAb095312D7fE84",
-  "method": "Change in pooled ETH per stETH share across each daily oracle report, annualised over the report's timeElapsed (Lido's documented APR formula). Net of Lido's fee.",
-  "aprAverage": 3.3425,
-  "aprLatest": 2.3873,
+  "method": "Change in pooled ETH per stETH share between consecutive oracle reports, annualised over the time between their reference slots (Lido's documented APR formula). Net of Lido's fee.",
+  "aprAverage": 3.3357,
+  "aprLatest": 2.2263,
   "reportCount": 7,
-  "fromIso": "2026-12-01T12:00:11.000Z",
-  "asOfIso": "2026-12-07T12:00:11.000Z",
+  "fromIso": "2026-12-02T12:00:11.000Z",
+  "asOfIso": "2026-12-08T12:00:11.000Z",
   "reports": [
-    {
-      "reportTimestamp": 1796126411,
-      "block": 26535231,
-      "tx": "0x85ea8df8a99670e6c38e37b7b7e61f87e2c5c73ccd4d7993c07fe6fea6799882",
-      "apr": 2.2736,
-      "timeElapsed": 86400,
-      "reportIso": "2026-12-01T12:00:11.000Z"
-    },
     {
       "reportTimestamp": 1796212811,
       "block": 26542404,
@@ -64,12 +56,19 @@
       "apr": 2.3873,
       "timeElapsed": 86400,
       "reportIso": "2026-12-07T12:00:11.000Z"
+    },
+    {
+      "reportTimestamp": 1796731211,
+      "block": 26588948,
+      "apr": 2.2263,
+      "timeElapsed": 86400,
+      "reportIso": "2026-12-08T12:00:11.000Z"
     }
   ],
   "lastReading": {
-    "block": 26584686,
-    "refSlot": 15818399,
-    "reportTimestamp": 1796644811,
-    "ethPerShareE27": "1251321836594869792888296668"
+    "block": 26588948,
+    "refSlot": 15825599,
+    "reportTimestamp": 1796731211,
+    "ethPerShareE27": "1251398161379955310893174355"
   }
 }
