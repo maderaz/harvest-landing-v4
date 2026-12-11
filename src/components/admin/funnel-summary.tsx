@@ -1227,6 +1227,7 @@ const LANDING_LABELS: Record<string, string> = {
   "/best-crypto-casino-bonus": "Crypto Casino Bonus",
   "/ko/xrp-rich-list": "XRP Rich List (KO)",
   "/research/usdc-yield-report-november-2026": "USDC Yield Report (Nov 2026)",
+  "/yield-on-tokenized-stocks": "Yield on Tokenized Stocks",
 };
 
 // Research pages without an entry above read as a title from their slug,
@@ -1246,6 +1247,7 @@ const researchLabel = (path: string) =>
 const PINNED_LANDINGS: readonly string[] = [
   "/best-crypto-casino-bonus",
   "/research/usdc-yield-report-november-2026",
+  "/yield-on-tokenized-stocks",
 ];
 const NO_PINS: readonly string[] = [];
 const isPinnedLanding = (k: string, pins: readonly string[]) =>
