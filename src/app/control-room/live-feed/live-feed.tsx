@@ -216,6 +216,7 @@ const EDITORIAL_PAGES: Record<string, string> = {
   "best-crypto-casino-bonus": "Crypto Casino Bonus",
   "yield-on-tokenized-stocks": "Yield on Tokenized Stocks",
   "research/usdc-yield-report-november-2026": "USDC Yield Report (Nov 2026)",
+  "research/usdc-yield-report-december-2026": "USDC Yield Report (Dec 2026)",
 };
 // An hsid lives in per-tab sessionStorage, so it can persist for many hours
 // across a kept-open tab - the same visitor returning hours apart shares one
